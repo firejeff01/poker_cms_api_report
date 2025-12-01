@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35514.174
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Poker.CMS.Report.Api", "Poker.CMS.Report.Api\Poker.CMS.Report.Api.csproj", "{129ED411-D71A-4D51-8CBD-434647049271}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Poker.CMS.Report.Domain", "Poker.CMS.Report.Domain\Poker.CMS.Report.Domain.csproj", "{AA87C615-142F-4350-93E9-4357E802C0C6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Poker.CMS.Report.Infrastructure", "Poker.CMS.Report.Infrastructure\Poker.CMS.Report.Infrastructure.csproj", "{59EC8F68-1496-4461-BD56-C464413DEC25}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Poker.CMS.Report.Shared", "Poker.CMS.Report.Shared\Poker.CMS.Report.Shared.csproj", "{891181A6-8818-434F-A67F-F319278A66D4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{26AC98CB-8407-4A18-A396-9F99D136DD2E}"
+	ProjectSection(SolutionItems) = preProject
+		.dockerignore = .dockerignore
+		.gitignore = .gitignore
+		.gitlab-ci.yml = .gitlab-ci.yml
+		Dockerfile = Dockerfile
+		nuget.config = nuget.config
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{129ED411-D71A-4D51-8CBD-434647049271}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{129ED411-D71A-4D51-8CBD-434647049271}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{129ED411-D71A-4D51-8CBD-434647049271}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{129ED411-D71A-4D51-8CBD-434647049271}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AA87C615-142F-4350-93E9-4357E802C0C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA87C615-142F-4350-93E9-4357E802C0C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA87C615-142F-4350-93E9-4357E802C0C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA87C615-142F-4350-93E9-4357E802C0C6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{59EC8F68-1496-4461-BD56-C464413DEC25}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59EC8F68-1496-4461-BD56-C464413DEC25}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59EC8F68-1496-4461-BD56-C464413DEC25}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59EC8F68-1496-4461-BD56-C464413DEC25}.Release|Any CPU.Build.0 = Release|Any CPU
+		{891181A6-8818-434F-A67F-F319278A66D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{891181A6-8818-434F-A67F-F319278A66D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{891181A6-8818-434F-A67F-F319278A66D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{891181A6-8818-434F-A67F-F319278A66D4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

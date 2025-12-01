@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+	<NoWarn>$(NoWarn);1591;IDE0290;CS8618</NoWarn>
+	<!--  1591 忽略沒有註解 1591的警告 -->
+	<!--  IDE0290 忽略建議使用 primary constructor IDE0290的警告 -->
+	<!--  CS8618 忽略 property NullReferenceException 警告 -->
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Entities\Api\**" />
+    <EmbeddedResource Remove="Entities\Api\**" />
+    <None Remove="Entities\Api\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Repositories\Texas\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="14.0.0" />
+    <PackageReference Include="Dapper" Version="2.1.66" />
+    <PackageReference Include="Microsoft.Extensions.Http" Version="9.0.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Poker.CMS.Report.Shared\Poker.CMS.Report.Shared.csproj" />
+  </ItemGroup>
+
+</Project>

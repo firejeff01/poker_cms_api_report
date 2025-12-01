@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+	<NoWarn>$(NoWarn);1591;IDE0290;CS8618</NoWarn>
+	<!--  1591 忽略沒有註解 1591的警告 -->
+	<!--  IDE0290 忽略建議使用 primary constructor IDE0290的警告 -->
+	<!--  CS8618 忽略 property NullReferenceException 警告 -->
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Poker.CMS.Common" Version="0.0.272" />
+  </ItemGroup>
+
+</Project>
